@@ -1,0 +1,6 @@
+{
+  "name": "El Camion Cantina — NYC Concept",
+  "description": "Proposed Mexican restaurant website concept for El Camion Cantina at 194 Avenue A, New York, NY, designed by MRYNX Web Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
